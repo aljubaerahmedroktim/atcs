@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #f2f3f5;
+}
+.header{
+    text-align: center;
+    padding: 2rem;
+    text-decoration: underline;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+}
+.header img{
+    width: 120px;
+    padding: 0px 23px;
+}
+
+.detailsBox {
+    display: flex;
+    justify-content: center;
+}
+.detailsBox input[type="text"] {
+    margin: 0 21px 16px 0px;
+    padding: 14px 0px 0px 8px;
+    font-size: 15px;
+    border: none;
+    border-bottom: 2px solid;
+    outline: none;
+}

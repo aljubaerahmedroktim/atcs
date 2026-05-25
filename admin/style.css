@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.adminLogin{
+    display: flex;
+    justify-content: center;
+}
+.loginBox {
+    text-align: center;
+    background: #85cdfc;
+    border: 2px solid;
+    padding: 14px 70px;
+    border-radius: 5px;
+    margin-top: 7rem;
+}
+.loginBox h2 {
+    font-size: 36px;
+    text-decoration: underline;
+    margin-bottom: 25px;
+}
+.loginBox input {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    margin: 12px 0px;
+}
+#loginBtn {
+    padding: 10px 16px;
+    cursor: pointer;
+    background: white;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+
+/* =======================================================================
+                    Admin Dashboard Style 
+======================================================================= */
+
+.dashboardBody {
+    padding: 30px;
+}
+.dashboardBody a {
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.dashboardBody h1 {
+    text-align: center;
+    padding: 28px 0;
+    text-decoration: underline;
+}
+
+.dashboardBody h2 {
+    text-align: center;
+    margin-top: 2rem;
+}
+/* .tollTable {
+    width: 70%;
+    margin: auto;
+} */
+
+.content{
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    padding: 10px;
+    color: black;
+}
+.content th {
+    background: #009897;
+    padding: 6px;
+}
+/* .content tbody tr {
+     border-bottom: 1px solid #009897; 
+} */
+.content tbody tr:nth-of-type(even){
+    background: #ffff;
+}
+.content tbody tr:nth-of-type(odd){
+    background: #dddddd;
+}
+.content tbody td {
+    padding: 10px;
+    text-align: center;
+    border-right: 1px solid #009897;
+}
